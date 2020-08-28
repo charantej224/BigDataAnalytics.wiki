@@ -26,7 +26,7 @@ _**Results**_<br/><br/>
 
 _**Conclusion**_<br/>
 * the data shows the classification is binary its between M and B, but when put through clustering technique, 2 seems to be a number of cluster, but still 4 clusters seemed better number of cluster for the given data. This implies, the data within itself has a possibility of deviation from the just binary classification.
-* 
+* On reduction of dimensions from about 30 features by PCA into two features, the data seemed to be more organised and separated by clear line of difference. This shows PCA has been effective on this data and can be employed while considering the predictive modelling. 
 
 ### Data Analysis 3 : Statistical Analysis  <br/>
 _**Introduction**_<br/><br/>
