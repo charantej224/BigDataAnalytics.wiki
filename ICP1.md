@@ -9,9 +9,9 @@ _**Code**_<br/><br/>
 ![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/screenprint/co-relation-code.png) <br/>
 _**Results**_<br/><br/>
 ![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/plots/correlation_features.png)<br/>
-_**Conclusion**_<br/><br/>
+_**Conclusion**_<br/>
 * a few of co-relation feature as we see from the heat map are not very strong when compared with target the diagnosis.
-*  
+*  fractual_dimension_mean,fractual_dimension_se, texture_se are few of the postive correlated features but are relatively weak individually to contribute to the result.
 ### Data Analysis 2 : PCA and Cluster Analysis <br/>
 _**Introduction**_<br/><br/>
 KMeans clustering in one the machine learning algorithms which identifies clusters based on the data features. This technique helps us to identify the grouping of data with certain features. For example, our expectation in a binary classification is that we would have two clusters, but when projected and visualized correctly, we might find more number of clusters based on the data.<br/><br/>
@@ -22,8 +22,12 @@ _**Code**_<br/><br/>
 ![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/screenprint/PCA_code.png) <br/>
 _**Results**_<br/><br/>
 ![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/plots/kmeans-cluster-analysis.png) <br/>
-https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/plots/principle_component_analysis.png <br/>
-_**Conclusion**_<br/><br/>
+![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/plots/principle_component_analysis.png) <br/>
+
+_**Conclusion**_<br/>
+* the data shows the classification is binary its between M and B, but when put through clustering technique, 2 seems to be a number of cluster, but still 4 clusters seemed better number of cluster for the given data. This implies, the data within itself has a possibility of deviation from the just binary classification.
+* 
+
 ### Data Analysis 3 : Statistical Analysis  <br/>
 _**Introduction**_<br/><br/>
 Statistical analysis on the foundational terms is the analysis based on the mean, sum, count and standard deviations. These are simple calculations yet powerful. So performing mean over the features grouped by class can give us powerful insights. However, the foundational analysis can be considered along with other analysis to take a cumulative decision about the data. Without considerations from other anlaysis, mean based analyis would quickly endup as pitfall.<br/><br/>
