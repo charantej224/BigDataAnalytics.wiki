@@ -45,4 +45,12 @@ _**Conclusion**_<br/><br/>
 * In terms of mean the a number of values are in-significant, but it also means that these values can be in-significant in terms of values but not really insignificant for the co-relation (that is possibility that these values can only be between 0 and 1 for instance, But doesn't mean they are useless feature).
 * the above point is one such pitfall which identifies issues with mean.
 
- 
+***
+## Learning & Issues<br/>
+***
+* ability to analyse Data by Co-relation, PCA, Clustering and mean.
+* No issues found during analysis or execution of the data.
+***
+## References<br/>
+***
+https://en.wikipedia.org/wiki/Principal_component_analysis#:~:text=Principal%20component%20analysis%20(PCA)%20is,components%20and%20ignoring%20the%20rest.
