@@ -36,3 +36,8 @@ _**Code**_<br/><br/>
 _**Results**_<br/><br/>
 ![](https://github.com/charantej224/BigDataAnalytics/blob/master/icp1/plots/mean_graph.png) <br/>
 _**Conclusion**_<br/><br/>
+* On basis of the analysis on the mean of the features, area_mean,area_se and area_worst are the highest values which shows significance difference between B and M types of cancers.
+* In terms of mean the a number of values are in-significant, but it also means that these values can be in-significant in terms of values but not really insignificant for the co-relation (that is possibility that these values can only be between 0 and 1 for instance, But doesn't mean they are useless feature).
+* the above point is one such pitfall which identifies issues with mean.
+
+ 
